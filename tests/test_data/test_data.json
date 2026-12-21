@@ -1,12 +1,64 @@
 {
-  "test_data": {
-    "users": [],
-    "products": [],
-    "scenarios": []
+  "search_terms": {
+    "valid_single_keyword": "laptop",
+    "valid_multiple_keywords": "gaming laptop",
+    "valid_product_specific": "headphones",
+    "valid_book_search": "book",
+    "invalid_search": "xyzabc123notarealproduct",
+    "special_characters_search": "@#$%^&*()"
+  },
+  "products": {
+    "search_laptop": {
+      "search_term": "laptop",
+      "expected_product_type": "electronics",
+      "min_expected_results": 1000,
+      "typical_price_range": "$200-$2000"
+    },
+    "search_headphones": {
+      "search_term": "headphones",
+      "expected_product_type": "electronics",
+      "min_expected_results": 1000,
+      "typical_price_range": "$10-$500"
+    },
+    "search_book": {
+      "search_term": "book",
+      "expected_product_type": "books",
+      "min_expected_results": 10000,
+      "typical_price_range": "$5-$30"
+    }
+  },
+  "filters": {
+    "price_min": 100,
+    "price_max": 500,
+    "min_rating": 4,
+    "rating_filter_text": "4 Stars & Up"
+  },
+  "pagination": {
+    "items_per_page": 48,
+    "max_pages_to_test": 5
+  },
+  "sort_options": {
+    "relevance": "relevanceblender",
+    "price_low_to_high": "price-asc-rank",
+    "price_high_to_low": "price-desc-rank",
+    "rating": "review-rank",
+    "newest": "date-desc-rank"
+  },
+  "product_actions": {
+    "valid_quantities": [1, 2, 5, 10],
+    "max_quantity_per_order": 999
+  },
+  "wait_times": {
+    "short_wait": 5,
+    "medium_wait": 10,
+    "long_wait": 30
   },
   "metadata": {
     "created_at": "2024-12-21",
-    "version": "1.0",
-    "description": "Test data for QA automation - to be populated after Phase 1 (Website Discovery)"
+    "version": "2.0",
+    "description": "Test data for QA automation - Amazon.com",
+    "last_updated": "2024-12-21",
+    "data_sources": ["Manual discovery via Playwright", "Amazon.com website analysis"],
+    "notes": "All test data is based on real Amazon.com website discovery. Search terms return consistent results."
   }
 }

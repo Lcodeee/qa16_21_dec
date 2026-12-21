@@ -2,7 +2,7 @@
 
 **Project:** QA Automation - Amazon.com
 
-**Current Phase:** 1 - Website Discovery and Analysis
+**Current Phase:** 2 - Test Planning
 
 **Status:** COMPLETED (Awaiting User Approval)
 
@@ -12,7 +12,7 @@
 
 - [x] Phase 0 - Project Initialization
 - [x] Phase 1 - Website Discovery and Analysis
-- [ ] Phase 2 - Test Planning
+- [x] Phase 2 - Test Planning
 - [ ] Phase 3 - Automation Architecture and Implementation
 - [ ] Phase 4 - Test Execution
 - [ ] Phase 5 - Reporting and Final Review
@@ -23,24 +23,35 @@ None
 
 ## Last Updated
 
-2024-12-21 (Phase 1 Completion)
+2024-12-21 (Phase 2 Completion)
 
-## Phase 1 Summary
+## Phase 2 Summary
 
-✓ Explored www.amazon.com using Playwright
-✓ Analyzed homepage structure and elements
-✓ Tested search functionality
-✓ Examined search results page layout
-✓ Reviewed product detail page structure
-✓ Documented all discovered pages
-✓ Identified test scenarios (high, medium, low priority)
-✓ Documented technical observations
-✓ Updated APPLICATION_ANALYSIS.md with comprehensive findings
+✓ Created comprehensive Test Plan based on APPLICATION_ANALYSIS findings
+✓ Designed 26 test cases across 5 functional modules
+✓ Prioritized tests by criticality (P0, P1, P2, P3)
+✓ Identified automation feasibility for each test case
+✓ Defined test data requirements and dependencies
+✓ Documented out-of-scope scenarios and reasons
+✓ Assessed risks and mitigation strategies
+✓ Updated TEST_PLAN.md with detailed specifications
 
-### Key Findings
+### Test Plan Summary
 
-**Pages Discovered:** 6 major pages (HomePage, SearchResults, ProductDetail, SignIn, Cart, OrderHistory)
+**Total Test Cases:** 26
+- **P0 (Critical):** 4 cases
+- **P1 (High):** 9 cases
+- **P2 (Medium):** 8 cases
+- **P3 (Low):** 5 cases
 
-**Testable Functionality:** Search, browsing, filtering, sorting, pagination, product details display
+**Modules Covered:**
+1. Homepage (5 test cases)
+2. Search Functionality (4 test cases)
+3. Search Results Page (6 test cases)
+4. Product Detail Page (8 test cases)
+5. Navigation & UI Consistency (3 test cases)
 
-**Limitations:** Geolocation-based content, authentication-required features, real-time inventory
+**Automation Status:**
+- Highly Automatable: 15+ cases
+- Moderately Automatable: 8 cases
+- Not Automatable (Out of Scope): Cart, Checkout, Auth

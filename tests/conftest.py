@@ -1,9 +1,15 @@
 import pytest
 import os
 from pathlib import Path
+from datetime import datetime
 from playwright.async_api import async_playwright
 from config.settings import settings
 from tests.utils.logger import logger
+from tests.pages.home_page import HomePage
+from tests.pages.search_page import SearchPage
+from tests.pages.search_results_page import SearchResultsPage
+from tests.pages.product_detail_page import ProductDetailPage
+from tests.pages.navigation_component import NavigationComponent
 
 settings.ensure_directories()
 
@@ -49,6 +55,32 @@ async def page(context):
     
     await page.close()
 
+# Page Object Fixtures
+@pytest.fixture(scope="function")
+async def home_page(page):
+    """Provide HomePage instance."""
+    return HomePage(page)
+
+@pytest.fixture(scope="function")
+async def search_page(page):
+    """Provide SearchPage instance."""
+    return SearchPage(page)
+
+@pytest.fixture(scope="function")
+async def search_results_page(page):
+    """Provide SearchResultsPage instance."""
+    return SearchResultsPage(page)
+
+@pytest.fixture(scope="function")
+async def product_detail_page(page):
+    """Provide ProductDetailPage instance."""
+    return ProductDetailPage(page)
+
+@pytest.fixture(scope="function")
+async def navigation_component(page):
+    """Provide NavigationComponent instance."""
+    return NavigationComponent(page)
+
 @pytest.fixture(autouse=True)
 def test_logger(request):
     """Automatically log test execution."""
@@ -56,4 +88,3 @@ def test_logger(request):
     yield
     logger.info(f"Completed test: {request.node.name}")
 
-from datetime import datetime
