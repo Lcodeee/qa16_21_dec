@@ -1,0 +1,12 @@
+{
+  "test_data": {
+    "users": [],
+    "products": [],
+    "scenarios": []
+  },
+  "metadata": {
+    "created_at": "2024-12-21",
+    "version": "1.0",
+    "description": "Test data for QA automation - to be populated after Phase 1 (Website Discovery)"
+  }
+}

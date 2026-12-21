@@ -1,0 +1,48 @@
+# QA Automation Project .gitignore
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Reports and Artifacts
+reports/allure-results/
+reports/allure-report/
+reports/screenshots/
+reports/execution-logs/
+artifacts/screenshots/
+artifacts/playwright-traces/
+
+# Browser downloads
+downloads/
+
+# Temporary files
+*.tmp
+*.temp
+.tmp/
